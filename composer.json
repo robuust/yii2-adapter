@@ -34,7 +34,7 @@
     "ext-pcre": "*",
     "ext-pdo": "*",
     "ext-zip": "*",
-    "craftcms/cms": "self.version",
+    "craftcms/cms": "6.0.0-beta.2",
     "creocoder/yii2-nested-sets": "~0.9.0",
     "mikehaertl/php-shellcommand": "^1.6.3",
     "samdark/yii2-psr-log-target": "^1.1.3",
